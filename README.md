@@ -7,7 +7,7 @@
 Built for the **Google Developer Groups (GDG) on Campus – COMSATS Lahore | Problem to Product 48-Hour Hackathon 2026**.
 
 <p align="center">
-  <a href="https://researchconnect.ai.studio/"><strong>🚀 Explore the Live Application</strong></a>
+  <a href="https://researchconnect.ai.studio/"><strong> Explore the Live Application</strong></a>
 </p>
 
 ---
