@@ -1,0 +1,8 @@
+{
+  "name": "ResearchConnect",
+  "description": "Student research collaboration platform connecting undergraduates, professors, and researchers for research opportunities, mentorship, and academic surveys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
